@@ -1,0 +1,15 @@
+{
+	"name": "disclosure",
+	"version": "0.0.1",
+	"scripts": {
+		"start": "http-server",
+		"demo": "http-server -o",
+		"test": "npx playwright test"
+	},
+	"devDependencies": {
+		"@playwright/test": "^1.53.2"
+	},
+	"dependencies": {
+		"http-server": "^14.1.1"
+	}
+}
